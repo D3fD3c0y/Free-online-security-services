@@ -239,9 +239,17 @@ https://github.com/feedly/skills/tree/main/skills/intelligence-requirements-buil
 | [Epios](https://epieos.com/) | The ultimate OSINT tool for email and phone reverse lookup | No | 2026-06-17 |
 | [File Phish](https://greylensresearch.github.io/filephish/) | A query builder that allows you to discover exposed documents, sensitive files, and hidden data across the web in seconds. | No | 2026-10-28 |
 | [Grep.app](https://grep.app/) | Effortlessly search for code, files, and paths across a million GitHub repositories. | No | 2026-08-17 |
+| [HudsonRock Domain Check](https://www.hudsonrock.com/are-you-compromised) | Check if your company's domain has been compromised by Infostealer malware in recent cybercrime campaigns | No | 2026-11-18 |
 | [Kronikier](https://kronikier.soxoj.com/) | Get historical contacts for a website from web.archive.org snapshots. Web version of https://github.com/soxoj/kronikier — consider installing the CLI for fuller results and faster scans. | No | 2026-06-02 |
 | [Max Intel — Free OSINT Tools](https://maxintel.org/) | Max Intel provides 100+ free OSINT tools for investigators, researchers, journalists, and cybersecurity professionals. Open-source intelligence (OSINT) is defined by U.S. Public Law 109-163 as intelligence produced from publicly available information that is collected, exploited, and disseminated in a timely manner to an appropriate audience. Search people, emails, usernames, domains, IP addresses, and more — no registration or API keys required. | No | 2026-06-18 |
-| [SpiderFoot](https://spiderfoot.tools/) | Skip the complex GitHub deployments and Python environments. Run comprehensive open-source intelligence (OSINT) scans, trace digital footprints, and uncover attack surfaces instantly. No installation required. | No | 2026-10-28 |
+| [Nikto.Online](https://nikto.online/) | Analyze Your Site. Vulnerability Scanner, Identify servers and software Detect XSS vulnerabilities. | No | 2026-11-18 |
+| [OSINT Tools and Resources Handbook](https://www.osinthandbook.com/) | An index of OSINT tools and resources curated by the team at i-Intelligence GmbH. | No | 2026-11-18 |
+| [Pastebin Search](https://pastebin-search.com/) | Search 33 Paste Sites | No | 2026-11-18 |
+| [Qualys SSL Labs](https://www.ssllabs.com/ssltest/) | This free online service performs a deep analysis of the configuration of any SSL web server on the public Internet. | No | 2026-11-18 |
+| [Ransomlook](https://www.ransomlook.io/) | Open-source intelligence on 647 ransomware groups, markets and threat actors. Updated live since 2022. | No | 2026-11-18 |
+| [Security lists for SOC/DFIR detections](https://github.com/mthcht/awesome-lists) | Awesome Security lists for SOC/CERT/CTI. | No | 2026-11-18 |
+| [SpiderFoot Online](https://spiderfoot.tools/) | Skip the complex GitHub deployments and Python environments. Run comprehensive open-source intelligence (OSINT) scans, trace digital footprints, and uncover attack surfaces instantly. No installation required. | No | 2026-10-28 |
+| [UpGuard Dark Web Scan](https://www.upguard.com/tools/dark-web-scan) | See how exposed you are on the dark web. Enter your domain. We search eight sources across the underground, and show you what surfaced. | No | 2026-11-18 |
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
