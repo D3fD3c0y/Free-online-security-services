@@ -210,7 +210,9 @@ https://github.com/feedly/skills/tree/main/skills/intelligence-requirements-buil
 | [Pikker](https://sandbox.pikker.ee) | Free public instance of Cuckoo sandbox | No | 2026-03-17 |
 | [Polyswarm](https://polyswarm.network/scan) | Crowdsourced Malware Analysis for new and emerging threats. | No | 2026-03-17 |
 | [Quicksand.io](https://scan.tylabs.com/) | Office document malware analysis. | No | 2026-03-17 |
+| [RepoSec](https://reposec.net/) | Scan any repository for malicious code. Detect backdoors, data exfiltration, obfuscated payloads, and more. | Yes | 2026-11-19 |
 | [Sandblast](https://threatpoint.checkpoint.com/ThreatPortal/emulation) | Check Point's public version of Threat Emulation. | Yes | 2026-03-17 |
+| [Scanrepo](https://www.scanrepo.dev/) | Free malware scanner for public repos. Paste a GitHub or Bitbucket URL — 31+ static rules, a 0–100 risk score and a verdict in seconds. | Yes | 2026-11-19 |
 | [SecondWrite](https://webportal.secondwrite.com/) | SecondWrite brings deep learning and forced code-execution to the battle against advanced malware. Our dynamic analysis malware detector uses patented technology to find, execute and characterize hidden code paths that other malware detectors miss. | Yes | 2026-03-17 |
 | [Talos File Reputation](https://talosintelligence.com/talos_file_reputation/) | The Cisco Talos Intelligence Group maintains a reputation disposition on billions of files. This reputation system is fed into the AMP, FirePower, ClamAV, and Open-Source Snort product lines. | No | 2026-03-17 |
 | [Triage](https://tria.ge/) | Hatching Triage is our state-of-the-art malware analysis sandbox designed for cross-platform support (Windows, Android, Linux, and macOS), high-volume malware analysis capabilities, and malware configuration extraction for dozens of malware families. | Yes | 2026-03-17 |
