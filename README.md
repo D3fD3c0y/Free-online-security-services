@@ -48,8 +48,9 @@ This is a list of free online tools that can be used for Blue team analyst to in
 | [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) | Policy enforcement, identity, sandboxing, and SRE for autonomous AI agents.  | No | 2026-06-02 |
 | [prompts.chat](https://prompts.chat/prompts) | Prompts, skills, workflows and bots: everything your agents need, in one place. Share, discover, and install from the community. Free and open source, self-host with complete privacy. | No | 2026-10-28 |
 | [PromptIntel](https://promptintel.novahunting.ai/) | A collaborative threat intel platform to identify patterns and artifacts indicating potential exploitation or misuse of Large Language Models. | No | 2026-08-02 |
+| [Intelligence Requirements Builder](https://github.com/feedly/skills/tree/main/skills/intelligence-requirements-builder) | tbd | No | 2026-12-06 |
+| [ThreatDefense Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. | No | 2026-12-06 |
 
-https://github.com/feedly/skills/tree/main/skills/intelligence-requirements-builder
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
