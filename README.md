@@ -37,6 +37,7 @@ This is a list of free online tools that can be used for Blue team analyst to in
 
 | Link | Description | Account required | Last date verified |
 |------|------------| ---------------- | ------------------ |
+| [AI jailbreak tools](https://aijailbreak.beacon.host/) | 83 tools for breaking and hardening LLMs | No | 2026-12-06 |
 | [Anthropic Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | The largest open-source cybersecurity skills library for AI agents. | No | 2026-08-02 |
 | [AIGregator](https://aigregator.com/) | Find the right AI tool, fast. Search, compare, and bookmark across every AI category. | No | 2026-06-02 |
 | [Claude agent skill creator](https://github.com/FrancyJGLisboa/agent-skill-creator) | Turn any workflow into reusable AI agent software that installs on 17 platforms — no spec writing, no prompt engineering, no coding required. | No | 2026-08-02 |
@@ -392,6 +393,7 @@ This is a list of free online tools that can be used for Blue team analyst to in
 | [Maltiverse](https://www.maltiverse.com/search) | Analyzes all the possible dimensions and points of view of known and classified IOC's to compare them with the unknown indicators for matching. | No | 2026-03-17 |
 | [OSIRIS AI](https://osirisai.live/) | OSIRIS (Open Source Intelligence & Reconnaissance Integrated System) is a real-time global intelligence dashboard built for situational awareness across multiple intelligence domains. This production-grade OSINT platform combines live flight tracking, CCTV networks, earthquake monitoring, conflict zone mapping, maritime intelligence, cyber reconnaissance, satellite monitoring, and 24/7 global news feeds—all in one GPU-accelerated interface. | No | 2026-05-27 |
 | [Poc-on-Github by Nomi-Sec](https://github.com/nomi-sec/PoC-in-GitHub) | PoC auto collect from GitHub. ⚠️ Be careful Malware. | No | 2026-03-17 |
+| [Post-Quantum Readiness Assessment](https://socradar.io/free-tools/post-quantum-readiness-checker) | See which of your servers negotiate hybrid post-quantum key exchange | No | 2026-12-06 |
 | [PulseDive](https://pulsedive.com/) | An analyst-centric threat intelligence platform that can provide users with comprehensive community threat intelligence to help identify known threats. | No | 2026-03-17 |
 | [STB cybersecurity](https://stbcybersecurity.com/) | 160+ live threat feeds. Ransomware tracking. CVE monitoring. When your business faces an attack, our incident response team is one call away. | No | 2026-04-06 
 | [The Cert graveyard](https://certgraveyard.org/) | The Cert Graveyard is a centralized place to document the abuse of code-signing certificates. | No | 2026-04-01 |
@@ -420,7 +422,8 @@ This is a list of free online tools that can be used for Blue team analyst to in
 | [Microsoft Threat Matrix for Storage Services](https://microsoft.github.io/Threat-matrix-for-storage-services/) | The purpose of the threat matrix for storage services is to conceptualize the known tactics, techniques, and procedures (TTP) that adversaries may use against this type accounts. | No | 2026-03-17 |
 | [OWASP Threat and Safeguard Matrix (TaSM)](https://owasp.org/www-project-threat-and-safeguard-matrix/) | The Threat and Safeguard Matrix (TaSM) is an action-oriented view to safeguard and enable the business created by CISO Tradecraft. | No | 2026-03-17 |
 | [Own the Browser](https://ownthebrowser.com/browsers/) | Browser Directory - Explore browser profiles and assessments | No | 2026-03-17 |
-| [Space Attack Research and Tactic Analysis (SPARTA) matrix](https://sparta.aerospace.org/) | SPARTA is intended to provide unclassified information to space professionals about how spacecraft may be compromised via cyber and traditional counterspace means. | No | 2026-03-17 |
+| [Space Attack Research and Tactic Analysis - SPARTA matrix](https://sparta.aerospace.org/) | SPARTA is intended to provide unclassified information to space professionals about how spacecraft may be compromised via cyber and traditional counterspace means. | No | 2026-03-17 |
+| [Yoink!](https://yoink.datasafari.org/yoink.html) | Your Observables Instantly Nabbed & Kategorized | No | 2026-12-06 |
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
